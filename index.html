@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS2 Fantasy League</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <h1 class="header__title">CS2 <span style="color: rgba(200,200,200,0.85)">Fantasy</span></h1>
+            <div class="stats-bar">
+                <div class="stats-bar__item">Очки команды: <span id="score">0</span></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- НОВЫЙ БЛОК: Бегущая строка рейтинга HLTV -->
+    <div class="ticker-wrapper">
+        <div class="ticker__title">HLTV TOP 20</div>
+        <div class="ticker" id="ranking-list">
+            <!-- Карточки команд дублируются внутри JS для бесконечной ленты -->
+        </div>
+    </div>
+
+    <!-- Возвращаем стандартную чистую сетку без боковой панели -->
+    <main class="main container">
+        <!-- Сетка собранной команды -->
+        <section class="fantasy-team">
+            <h2 class="section-title">Ваша команда (<span id="team-count">0</span>/5)</h2>
+            <div class="team-slots" id="team-slots">
+                <!-- Слоты генерируются через JS -->
+            </div>
+            <button class="btn btn--primary" id="btn-calculate" disabled>Симулировать матч</button>
+        </section>
+
+        <!-- Рынок доступных игроков -->
+        <section class="market">
+            <h2 class="section-title">Доступные игроки</h2>
+            <div class="market-grid" id="market-grid">
+                <!-- Карточки генерируются через JS -->
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
